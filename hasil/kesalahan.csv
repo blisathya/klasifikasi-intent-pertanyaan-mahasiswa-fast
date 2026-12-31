@@ -1,0 +1,7 @@
+teks,intent,teks_bersih,prediksi
+Kapan wisuda periode berikutnya digelar?,tanya_jadwal,wisuda periode ikut gelar,lainnya
+Hasil ujian Statistika sudah keluar belum?,tanya_nilai,hasil uji statistika keluar,tanya_jadwal
+Ada bantuan biaya kuliah untuk mahasiswa kurang mampu?,tanya_beasiswa,bantu biaya kuliah mahasiswa kurang mampu,lainnya
+Pendaftaran KIP Kuliah masih dibuka?,tanya_beasiswa,daftar kip kuliah buka,lainnya
+Siapa yang mengajar Kecerdasan Buatan?,tanya_dosen,ajar cerdas buat,lainnya
+Saya mau minta surat aktif kuliah untuk orang tua,tanya_administrasi,mau minta surat aktif kuliah orang tua,lainnya

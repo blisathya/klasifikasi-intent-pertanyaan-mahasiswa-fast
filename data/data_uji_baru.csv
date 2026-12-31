@@ -1,0 +1,36 @@
+teks,intent
+Hari Senin besok saya masuk kuliah jam berapa?,tanya_jadwal
+UTS semester genap mulai tanggal berapa ya,tanya_jadwal
+Jadwal bimbingan akademik minggu ini sudah ada?,tanya_jadwal
+Kuliah Basis Data dipindah ke hari apa?,tanya_jadwal
+Kapan wisuda periode berikutnya digelar?,tanya_jadwal
+IPK saya semester lalu bisa dicek di mana?,tanya_nilai
+Nilai praktikum saya kok masih kosong,tanya_nilai
+Bagaimana kalau saya keberatan dengan nilai akhir?,tanya_nilai
+Hasil ujian Statistika sudah keluar belum?,tanya_nilai
+Nilai C apakah masih bisa diperbaiki?,tanya_nilai
+"Saya lupa isi KRS, masih bisa menyusul?",tanya_krs
+Berapa SKS maksimal yang boleh saya ambil?,tanya_krs
+Kelas pilihan sudah penuh saat input KRS,tanya_krs
+Cara membatalkan mata kuliah yang sudah diambil,tanya_krs
+KRS saya belum disetujui pembimbing akademik,tanya_krs
+Ada bantuan biaya kuliah untuk mahasiswa kurang mampu?,tanya_beasiswa
+Pendaftaran KIP Kuliah masih dibuka?,tanya_beasiswa
+Berkas apa yang disiapkan untuk melamar beasiswa?,tanya_beasiswa
+IPK minimal penerima beasiswa berapa?,tanya_beasiswa
+Uang beasiswa cair kapan?,tanya_beasiswa
+Siapa yang mengajar Kecerdasan Buatan?,tanya_dosen
+Bagaimana menghubungi pembimbing skripsi saya?,tanya_dosen
+Pak kaprodi bisa ditemui di ruang mana?,tanya_dosen
+Dosen Pemrograman Web hari ini hadir tidak?,tanya_dosen
+Email dosen wali saya apa?,tanya_dosen
+Saya mau minta surat aktif kuliah untuk orang tua,tanya_administrasi
+UKT bisa dibayar lewat bank apa saja?,tanya_administrasi
+Syarat mengajukan cuti kuliah apa?,tanya_administrasi
+Legalisir transkrip diurus di bagian mana?,tanya_administrasi
+"KTM saya hilang, urus penggantinya gimana?",tanya_administrasi
+Password wifi kampus apa?,lainnya
+Perpustakaan buka sampai jam berapa?,lainnya
+Ada kegiatan UKM yang bisa saya ikuti?,lainnya
+Di mana tempat parkir motor mahasiswa?,lainnya
+Kantin fakultas ada di sebelah mana?,lainnya

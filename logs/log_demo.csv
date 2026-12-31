@@ -1,0 +1,7 @@
+id,waktu,versi_model,teks,prediksi,keyakinan,respons_ms,koreksi
+0d08d92c,2026-12-31T07:04:12,v1,Bantuan biaya untuk mahasiswa tidak mampu ada?,lainnya,0.548,13.07,tanya_beasiswa
+2f6475a8,2026-12-31T07:04:12,v1,Apakah KIP masih menerima pendaftar?,lainnya,0.209,36.53,tanya_beasiswa
+c274f5b1,2026-12-31T07:04:12,v1,Siapa yang mengajar Jaringan Komputer?,lainnya,0.252,15.47,tanya_dosen
+91479621,2026-12-31T07:04:12,v1,Saya perlu surat aktif kuliah,tanya_jadwal,0.172,2.76,tanya_administrasi
+186c1621,2026-12-31T07:04:12,v1,Tanggal wisuda sudah ditentukan?,lainnya,0.397,5.25,tanya_jadwal
+3549f469,2026-12-31T07:04:12,v1,Password portal saya lupa,tanya_administrasi,0.202,88.22,

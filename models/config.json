@@ -1,0 +1,8 @@
+{
+  "model": "LR",
+  "regularisasi": "l1",
+  "param": 0.001,
+  "seed": 42,
+  "python": "3.12.3",
+  "sklearn": "1.9.1"
+}
