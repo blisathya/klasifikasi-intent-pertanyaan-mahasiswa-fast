@@ -1,4 +1,4 @@
-# Project UAS NLP: Klasifikasi Intent Pertanyaan Mahasiswa FST
+# Project UAS NLP: Klasifikasi Intent Pertanyaan Mahasiswa FAST
 Kelanjutan Project UTS (lihat README_UTS.md). I Gede Sathya Adi Wijaya, 2313231015.
 
 ## Menjalankan
