@@ -12,7 +12,7 @@ JAWAB = {"tanya_jadwal": "Silakan cek jadwal di portal akademik atau pengumuman 
          "lainnya": "Pertanyaan umum, silakan hubungi layanan informasi fakultas."}
 load = st.cache_resource(inf.muat)
 versi, model = load(inf.versi_terbaru())
-st.title("Klasifikasi Intent Pertanyaan Mahasiswa FST")
+st.title("Klasifikasi Intent Pertanyaan Mahasiswa FAST")
 st.caption(f"Model {versi}. Jangan menulis data pribadi.")
 teks = st.text_input("Tulis pertanyaan Anda")
 if st.button("Kirim"):
